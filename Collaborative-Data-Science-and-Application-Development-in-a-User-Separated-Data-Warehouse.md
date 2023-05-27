@@ -4,8 +4,8 @@
   - Problem Overview
   - Challenges
 - Responsibilities of Developers and Data Scientists
-  - Developer Responsibilities
   - Data Scientist Responsibilities
+  - Developer Responsibilities
   - Collaborative Responsibilities
 - Considerations for Building the Solution
   - Modularity and Reusability
@@ -43,18 +43,18 @@ To address these challenges, a well-thought-out solution is required that enable
 
 ## Responsibilities of Developers and Data Scientists
 
-### Developer Responsibilities
+### Data Scientist Responsibilities
 
 * The data scientist can work on developing and testing the models in their own isolated environment, such as their local machine or a dedicated development server.
 * They can use their preferred tools and libraries, such as Pandas for data wrangling and scikit-learn for model development.
-* The data scientist can create separate scripts or notebooks within the 'models' folder to work on individual models.
+* The data scientist can create separate scripts or notebooks within the `models` folder to work on individual models.
 * They should focus on using a single dataset for each model during development and testing, ensuring that the code is written in a way that allows easy substitution of datasets.
 
-### Data Scientist Responsibilities
+### Developer Responsibilities
 
 * The application developer can focus on the application part, which includes tasks like data extraction, applying models to all datasets, and reloading data.
 * They work within their own isolated environment, such as their local machine or a dedicated development server, separate from the data scientist's environment.
-* The application developer can create scripts within the 'scripts' folder to handle the application-related tasks.
+* The application developer can create scripts within the `scripts` folder to handle the application-related tasks.
 * They can utilize libraries like Pandas to extract and manipulate data, and the serialized models provided by the data scientist for model application.
 * The application developer should write functions or scripts that can load the serialized models, apply them to all datasets in the user schemas, and save the results back to the warehouse.
 * They can also handle other tasks like data extraction, data transformation, and loading data into the warehouse.
